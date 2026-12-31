@@ -95,6 +95,31 @@ a { color: var(--accent); }
   color: var(--muted); font-size: 0.95rem;
 }
 
+/* piano keys strip */
+.keys {
+  display: flex; height: 34px; overflow: hidden;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  background: #FFF;
+}
+.keys span {
+  flex: 1 1 0; border-right: 1px solid var(--line); position: relative;
+}
+.keys span::after {
+  content: ""; position: absolute; top: 0; right: -9px;
+  width: 18px; height: 20px; background: var(--ink); z-index: 1;
+}
+.keys span:last-child::after { display: none; }
+
+/* booking form */
+.book-form { display: grid; gap: 14px; margin-top: 8px; }
+.book-form label { display: grid; gap: 6px; font-weight: 600; font-size: 0.98rem; }
+.book-form input, .book-form select, .book-form textarea {
+  font: inherit; font-weight: normal;
+  padding: 11px 12px; border: 1px solid var(--line); border-radius: 6px;
+  background: #FFF; color: var(--ink); width: 100%;
+}
+.book-form button { justify-self: start; border: none; cursor: pointer; font-size: 1rem; }
+
 @media (max-width: 640px) {
   .hero { padding: 36px 0 32px; }
   .hero-text h1 { font-size: 2rem; }

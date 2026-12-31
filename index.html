@@ -14,9 +14,10 @@
     <a class="brand" href="#top">Jean Bouphard Laguerre</a>
     <nav>
       <a href="#about">About</a>
+      <a href="#services">Services</a>
       <a href="#ventures">Ventures</a>
       <a href="#music">Music</a>
-      <a href="#contact">Contact</a>
+      <a href="#book">Book me</a>
     </nav>
   </div>
 </header>
@@ -29,8 +30,8 @@
         <h1>Pianist. Entrepreneur. Builder.</h1>
         <p class="hero-sub">I play piano, I teach, and I build businesses. I'm based in Philadelphia and grew up in Haiti.</p>
         <div class="hero-actions">
-          <a class="btn" href="https://rondolessons.com">Take a piano lesson</a>
-          <a class="btn btn-ghost" href="https://jexali.com">Visit Jexali</a>
+          <a class="btn" href="#book">Book me for your event</a>
+          <a class="btn btn-ghost" href="https://rondolessons.com">Take a piano lesson</a>
         </div>
       </div>
       <div class="hero-photo">
@@ -45,6 +46,26 @@
       <p>I grew up in Formond, a small town near Torbeck in southern Haiti, and I now live in Philadelphia, Pennsylvania. Music came first. I'm a pianist trained in gospel and jazz, and I teach students online through Rondo Lessons.</p>
       <p>Then I started building. I founded Jexali, a marketplace where independent sellers keep 90% of each sale, and Tixali, a ticketing platform where organizers can list events for free and keep 95%. With KayWeb Studio, I build websites for small businesses. GadeBoul and Djakout Mache are projects I'm building for Haiti.</p>
       <p>I usually start with a real need and build from there.</p>
+    </div>
+  </section>
+
+  <div class="keys" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <section id="services" class="section">
+    <div class="wrap">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Piano for your event</h3>
+          <p>Worship services, church programs, weddings, parties, receptions, funerals and private events — in the Philadelphia area. Gospel, jazz, worship and the songs your guests know and love, played live.</p>
+          <p><a href="#book">Check a date →</a></p>
+        </article>
+        <article class="card">
+          <h3>Piano lessons</h3>
+          <p>One-to-one lessons, live online, for beginners and returning players. We build each lesson around the music you want to play — gospel, jazz, worship, or the classics.</p>
+          <p><a href="#book">Ask about lessons →</a></p>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -88,7 +109,49 @@
     </div>
   </section>
 
-  <section id="contact" class="section section-alt">
+  <section id="book" class="section section-alt">
+    <div class="wrap narrow">
+      <h2>Book me</h2>
+      <p>Tell me about your event or your lesson plans, and I'll reply personally — usually within a day. Rates depend on the date, the place and what you need, so give me the details and I'll send you a fair price.</p>
+      <form class="book-form" action="https://formsubmit.co/ljeanbouphard@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New booking request — jeanbouphardlaguerre.com">
+        <input type="hidden" name="_captcha" value="true">
+        <label>Your name
+          <input type="text" name="name" required>
+        </label>
+        <label>Your email
+          <input type="email" name="email" required>
+        </label>
+        <label>Your phone (optional)
+          <input type="tel" name="phone">
+        </label>
+        <label>What do you need?
+          <select name="service" required>
+            <option value="Worship service">Worship service</option>
+            <option value="Church program">Church program</option>
+            <option value="Wedding">Wedding</option>
+            <option value="Party">Party</option>
+            <option value="Reception / private event">Reception / private event</option>
+            <option value="Funeral">Funeral</option>
+            <option value="Piano lessons">Piano lessons</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+        <label>Date of the event (or "not sure yet")
+          <input type="text" name="date">
+        </label>
+        <label>Where? (city, church or venue)
+          <input type="text" name="location">
+        </label>
+        <label>Tell me more
+          <textarea name="message" rows="4"></textarea>
+        </label>
+        <button class="btn" type="submit">Send the request</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
     <div class="wrap narrow">
       <h2>Contact</h2>
       <p>For piano lessons, start at <a href="https://rondolessons.com">rondolessons.com</a>. For a marketplace shop, visit <a href="https://jexali.com">jexali.com</a>. For tickets for your event, see <a href="https://gettixali.com">gettixali.com</a>. Each project answers through its own site.</p>
